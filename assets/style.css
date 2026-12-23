@@ -694,6 +694,15 @@ a.cont-card .cont-go{color:var(--or-clair);}
   color:var(--or-clair);
 }
 
+/* Ligne CONVICTIONS du livre : appreciation de l'atelier, sans guillemets ni source. */
+.notice-conviction{
+  margin:14px 0 0;
+  font-size:17px;
+  font-style:italic;
+  font-weight:300;
+  color:rgba(201,162,75,.82);
+}
+
 .notice-quote--soon{
   font-size:14.5px;
   color:rgba(143,136,126,.78);
