@@ -1,0 +1,356 @@
+/* Rubrique Femmes — a inclure dans assets/style.css au moment de la mise en ligne */
+
+.femmes-rang{
+  margin:0 0 6px;
+  font-family:var(--caps);
+  font-size:10px;
+  letter-spacing:.3em;
+  text-transform:uppercase;
+  color:var(--or);
+}
+
+.femmes-top .notice-story{ max-width:62ch; }
+
+.femmes-index{ margin:56px 0 0; }
+
+.fr-bande{ margin:26px 0 0; }
+
+.fr-bande-titre{
+  margin:0 0 10px;
+  font-family:var(--caps);
+  font-size:11px;
+  letter-spacing:.26em;
+  text-transform:uppercase;
+  color:rgba(201,162,75,.78);
+}
+.fr-bande-titre a{ color:inherit; text-decoration:none; border-bottom:1px solid rgba(201,162,75,.28); }
+
+.fr-liste{
+  list-style:none;
+  margin:0;
+  padding:0;
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:6px 32px;
+}
+
+.fr-liste li a{
+  display:flex;
+  gap:12px;
+  align-items:baseline;
+  padding:5px 0;
+  border-bottom:1px solid rgba(242,235,221,.07);
+  text-decoration:none;
+  color:rgba(242,235,221,.92);
+  font-size:15.5px;
+  font-weight:300;
+}
+
+.fr-rang{
+  font-family:var(--caps);
+  font-size:10px;
+  letter-spacing:.18em;
+  color:rgba(201,162,75,.85);
+  min-width:2.2em;
+}
+
+.fr-nom{ flex:1 1 auto; }
+
+.fr-pays{
+  font-size:12.5px;
+  color:rgba(143,136,126,.85);
+  white-space:nowrap;
+}
+
+@media (max-width:720px){
+  .fr-liste{ grid-template-columns:1fr; }
+}
+
+.maquette-banner{
+  margin:0 0 18px;
+  padding:8px 14px;
+  border:1px solid rgba(201,162,75,.45);
+  font-family:var(--caps);
+  font-size:9.5px;
+  letter-spacing:.24em;
+  text-transform:uppercase;
+  color:rgba(201,162,75,.9);
+}
+
+.sous-titre{
+  margin:6px 0 0;
+  font-size:17px;
+  font-style:italic;
+  font-weight:300;
+  color:rgba(242,235,221,.82);
+}
+.sous-titre sup{ font-size:11px; }
+
+.fr-vide .fr-nom{ color:rgba(143,136,126,.6); font-style:italic; }
+
+/* lisibilité de la ligne de source sur fond noir */
+.femmes .note{
+  color:rgba(242,235,221,.82);
+  font-style:normal;
+  font-size:14px;
+  letter-spacing:.01em;
+}
+.femmes .note em{ color:rgba(201,162,75,.9); font-style:italic; }
+
+/* sur téléphone : le nom à côté du portrait, jamais sous un grand cartouche */
+@media (max-width:700px){
+  .femmes .notice{
+    grid-template-columns:92px 1fr;
+    gap:16px;
+    align-items:start;
+  }
+  .femmes .notice-portrait{
+    max-width:none;
+    width:92px;
+    padding:4px;
+  }
+  .femmes .notice-portrait span{
+    font-size:7.5px;
+    letter-spacing:.16em;
+    line-height:1.5;
+  }
+  .femmes .notice-body h2{
+    font-size:clamp(19px,5.6vw,24px);
+    line-height:1.15;
+  }
+  .femmes .femmes-rang{ margin-bottom:4px; }
+  .femmes .notice-dates{ margin-top:6px; }
+}
+
+/* pyramide du sommet : une silhouette qui se resserre vers le haut */
+.femmes-pyramide{
+  margin:26px 0 10px;
+}
+.fr-row{
+  display:flex;
+  justify-content:center;
+  align-items:flex-start;
+  gap:clamp(8px,1.6vw,22px);
+  margin:0 0 clamp(12px,1.8vw,22px);
+}
+.fr-card{
+  display:block;
+  width:clamp(118px,13vw,168px);
+  text-decoration:none;
+  text-align:center;
+  color:inherit;
+}
+.fr-card .fr-photo{
+  position:relative;
+  aspect-ratio:3/4;
+  overflow:hidden;
+  border:1px solid rgba(201,162,75,.24);
+  background:linear-gradient(160deg,#0e0e0d,#080808);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.fr-card .fr-photo img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
+.fr-card .fr-photo span{
+  font-family:var(--caps);
+  font-size:7.5px;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:rgba(201,162,75,.55);
+  line-height:1.7;
+}
+.fr-card .fr-n{
+  margin:9px 0 0;
+  font-family:var(--caps);
+  font-size:9px;
+  letter-spacing:.24em;
+  color:var(--or);
+}
+.fr-card .fr-name{
+  margin:3px 0 0;
+  font-family:var(--caps);
+  font-size:12px;
+  letter-spacing:.08em;
+  line-height:1.35;
+  color:rgba(242,235,221,.95);
+}
+.fr-card .fr-fort{
+  margin:4px 0 0;
+  font-size:11px;
+  color:rgba(143,136,126,.92);
+}
+.fr-card--vide .fr-photo{ border-style:dashed; border-color:rgba(201,162,75,.18); }
+
+@media (max-width:700px){
+  .fr-card{ width:clamp(66px,17vw,110px); }
+  .fr-card .fr-name{ font-size:10px; letter-spacing:.05em; }
+  .fr-card .fr-fort{ font-size:9.5px; }
+  .fr-card .fr-n{ font-size:8px; margin-top:6px; }
+  .fr-row{ gap:7px; }
+}
+
+/* pyramide des cent portraits : le sommet porte « Anonyme », symbole et non rang */
+.femmes-legende{
+  margin:10px 0 0;
+  font-size:14px;
+  font-weight:300;
+  color:rgba(242,235,221,.72);
+}
+.femmes-legende a{ color:rgba(201,162,75,.92); }
+
+.pyramide{
+  margin:34px auto 8px;
+  max-width:960px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:3px;
+}
+.py-apex{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  margin-bottom:10px;
+}
+.py-apex-mot{
+  font-family:var(--caps);
+  font-size:13px;
+  letter-spacing:.34em;
+  text-transform:uppercase;
+  color:var(--or);
+  border:1px solid rgba(201,162,75,.45);
+  padding:10px 16px 9px;
+}
+.py-apex-note{
+  margin-top:6px;
+  font-size:10.5px;
+  letter-spacing:.12em;
+  color:rgba(143,136,126,.9);
+}
+.py-rang{
+  display:grid;
+  grid-template-columns:repeat(var(--n), 1fr);
+  gap:3px;
+  width:calc(100% * var(--n) / 19);
+}
+.fr-tuile{
+  display:block;
+  aspect-ratio:3/4;
+  overflow:hidden;
+  background:linear-gradient(160deg,#0e0e0d,#080808);
+  border:1px solid rgba(201,162,75,.14);
+}
+.fr-tuile img{ width:100%; height:100%; object-fit:cover; display:block; }
+.fr-tuile--vide{
+  border-style:dashed;
+  border-color:rgba(201,162,75,.16);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.fr-tuile--vide span{
+  font-family:var(--caps);
+  font-size:7px;
+  color:rgba(201,162,75,.4);
+}
+@media (max-width:700px){
+  .pyramide{ gap:2px; margin-top:24px; }
+  .py-rang{ gap:2px; }
+  .fr-tuile--vide span{ font-size:0; }
+  .py-apex-mot{ font-size:10px; letter-spacing:.28em; padding:8px 12px; }
+}
+
+/* figure de la pyramide en perspective */
+.py-figure{ margin:30px 0 10px; }
+.py-svg{ width:100%; height:auto; display:block; }
+.py-figure figcaption{
+  margin:14px 0 0;
+  font-size:12.5px;
+  font-weight:300;
+  color:rgba(143,136,126,.92);
+  text-align:center;
+}
+
+/* cartouche du sommet, lisible a toutes les tailles */
+.py-sommet{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:4px;
+  margin:0 auto 10px;
+  width:max-content;
+  padding:9px 22px 8px;
+  border:1px solid rgba(201,162,75,.5);
+  background:rgba(8,8,8,.92);
+}
+.py-sommet-nom{
+  font-family:'Cinzel',serif;
+  font-size:13px;
+  letter-spacing:.34em;
+  text-indent:.34em;
+  color:#c9a24b;
+}
+.py-sommet-num{
+  font-size:11.5px;
+  font-weight:300;
+  letter-spacing:.06em;
+  color:rgba(143,136,126,.95);
+}
+@media (max-width:760px){
+  .py-sommet{ padding:7px 14px 6px; }
+  .py-sommet-nom{ font-size:11.5px; letter-spacing:.26em; text-indent:.26em; }
+  .py-sommet-num{ font-size:10px; }
+}
+
+/* rang Forbes a cote du numero de fiche */
+.fr-forbes{
+  font-family:var(--caps);
+  font-size:8.5px;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:rgba(201,162,75,.72);
+  margin-right:12px;
+  white-space:nowrap;
+}
+@media (max-width:760px){ .fr-forbes{ font-size:8px; margin-right:8px; } }
+
+/* champs separes : residence Forbes et citoyennete */
+.femmes-cite{
+  margin:4px 0 0;
+  font-size:12.5px;
+  font-weight:300;
+  color:rgba(242,235,221,.8);
+}
+.fr-colonnes{
+  margin:14px 0 4px;
+  font-family:var(--caps);
+  font-size:9px;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+  color:rgba(201,162,75,.7);
+}
+
+.femmes-paysnote{
+  margin:4px 0 0;
+  font-size:12px;
+  font-weight:300;
+  font-style:italic;
+  color:rgba(143,136,126,.9);
+}
+
+/* scene : cadrage large au bureau, cadrage portrait sur mobile */
+.py-tall { display: none; }
+@media (max-width: 720px) {
+  .py-wide { display: none; }
+  .py-tall { display: block; }
+}
+
+/* chaque tuile mene a sa notice */
+.py-svg a { cursor: pointer; }
+.py-svg a:hover polygon, .py-svg a:focus polygon { stroke: rgba(233,200,120,.95); }
+.py-svg a:focus { outline: none; }
