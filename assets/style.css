@@ -770,3 +770,13 @@ a.cont-card .cont-go{color:var(--or-clair);}
 .hero-actions{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:clamp(24px,4vh,46px)}
 .hero-actions .btn{margin-top:0}
 .top-links{display:flex;gap:26px;align-items:center}
+
+@media (max-width:620px){
+  .hero-actions{gap:10px;}
+  .hero-actions .btn{padding:13px 18px;font-size:9.5px;letter-spacing:.18em;}
+  .top{flex-wrap:wrap;row-gap:8px;padding-top:18px;padding-bottom:18px;}
+  .brand{font-size:10px;letter-spacing:.24em;}
+  .top-links{margin-left:auto;gap:14px;}
+  .top > .back{margin-left:auto;}
+  .back{font-size:9px;letter-spacing:.18em;}
+}
